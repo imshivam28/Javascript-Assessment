@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learner Performance Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Learner's Performance Calculator</h1>
+        <p>Enter your details and module marks below.</p>
+
+        <form id="resultForm">
+
+            <label for="learnerName">Learner Name</label>
+            <input
+                type="text"
+                id="learnerName"
+                placeholder="Enter your name"
+                required
+            >
+
+            <label for="module1">Module 1 Marks</label>
+            <input
+                type="number"
+                id="module1"
+                placeholder="Enter marks (0-100)"
+                min="0"
+                max="100"
+                required
+            >
+
+            <label for="module2">Module 2 Marks</label>
+            <input
+                type="number"
+                id="module2"
+                placeholder="Enter marks (0-100)"
+                min="0"
+                max="100"
+                required
+            >
+
+            <label for="module3">Module 3 Marks</label>
+            <input
+                type="number"
+                id="module3"
+                placeholder="Enter marks (0-100)"
+                min="0"
+                max="100"
+                required
+            >
+
+            <button type="submit">Calculate Result</button>
+
+        </form>
+
+        <p id="errorMessage"></p>
+
+        <div id="result" class="result-box">
+
+            <h2>Results Summary</h2>
+
+            <p>Learner Name: <span id="displayName"></span></p>
+
+            <p>Total Marks: <span id="total"></span></p>
+
+            <p>Average Marks: <span id="average"></span></p>
+
+            <p>Final Grade: <span id="grade"></span></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
